@@ -2,14 +2,14 @@ This is the class that controls every draw call that makes this game engine a ga
 
 This page is also unfinished. TODO
 
- - ## Eklips.UI.render(fun)
+ - ## Eklips.UI.render(`fun`)
      Render all blit calls from highest layer first to lowest layer last.
 
      ```
      fun = This was made for fun, If True. The renderer breaks
      ```
 
- - ## Eklips.UI.slider(x, y, min_value, max_value...)
+ - ## Eklips.UI.slider(`x, y, min_value, max_value...`)
      Displays a slider that can be changed
      Returns the value of the slider
      
@@ -50,7 +50,7 @@ This page is also unfinished. TODO
      add_bg = If a black background should be displayed at Layer 0.
      ```
 
- - ## Eklips.UI.input(size, pos, AlwaysOn...)
+ - ## Eklips.UI.input(`size, pos, AlwaysOn...`)
      Displays an inputbox that allows the user to write on it
      Returns the value of the inputbox.
      
