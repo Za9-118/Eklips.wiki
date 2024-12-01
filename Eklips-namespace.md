@@ -1,4 +1,3 @@
-# Eklips namespace
 This is a namespace that contains all libraries on the Eklips engine.
 Currently, In version 3.1.0-beta1, This namespace doesnt exist. Use the Sol namespace instead. This will be fixed in version 3.1.0-beta2.
 
