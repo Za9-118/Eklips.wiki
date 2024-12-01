@@ -10,5 +10,5 @@ This is the class that contains code that shows the console, the console can onl
     Add text to the console interface. Automatically ends with `\n`.
 
     ```
-    text = A string that is the text to be displayed.
+    text = A string that is the text to be displayed. (REQUIRED)
     ```
