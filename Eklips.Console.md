@@ -1,4 +1,3 @@
-# Eklips.Console
 This is the class that contains code that shows the console, the console can only be invoked by a script. The `eklips` folder has code that invokes the console by pressing the `key_cheats` key (defaulted to `).
 
  - ## Eklips.Console.Show()
