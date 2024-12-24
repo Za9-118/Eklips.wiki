@@ -1,7 +1,7 @@
 Welcome to the Eklips wiki!
 
 This wiki will show all documentation on the Sol Superset language and how to start using Eklips.
-This is for developers looking to use Eklips to make games, if you are a user please go to the <a href=userm.md>User Manual</a>.
+This is for developers looking to use Eklips to make games, if you are a user please go to the <a href=[userm.md](https://www.youtube.com/watch?v=dQw4w9WgXcQ&pp=ygUIcmlja3JvbGw%3D)>User Manual</a>.
 
 ## Getting Started
 Here is a basic guide to get started with using Eklips.
