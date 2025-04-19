@@ -1,4 +1,4 @@
-This is the class that loads every resource in the data folder on engine startup (images, audio, zipfiles, JSON files, etc..)
+This is the class that loads every resource in the package folder on engine startup (images, audio, zipfiles, JSON files, etc..)
 Most functions here will save their outcome to memory to make it faster to remake them again. Remaking the same object is usually not a good idea. But so am i. 
 
  - ## Eklips.Resource.RenderText(`text, size, font, color`)
