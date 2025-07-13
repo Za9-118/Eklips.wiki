@@ -1,1 +1,0 @@
-This is the same namespace as the [Eklips namespace](https://github.com/Za9-118/Eklips/wiki/Eklips-namespace), but for backwards-compatibility as the Eklips engine used to be called Sol. We changed the name for people to not be confused to which Sol is our engine.
