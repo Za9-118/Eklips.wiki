@@ -10,7 +10,8 @@ Here is a basic guide to get started with using Eklips.
  1. [Setting up the project](#setting-up-the-project)
  2. [Modifying basic assets](#modifying-basic-assets)
  3. [Where needed files are stored and their use](#where-needed-files-are-stored-and-their-use)
- 4. [Wiki](https://github.com/Za9-118/Eklips/wiki)
+ 4. [How Eklips works](#how-eklips-works)
+ 5. [Wiki](https://github.com/Za9-118/Eklips/wiki)
 
 ## Setting up the project
 In the base package of Eklips, the project directory is "eklips" which includes media, data, etc.. to modify the name, first rename the folder, and go to the `Data.py` file at the root of the engine which should look like:
@@ -54,6 +55,13 @@ There are 2 files in the base package that are needed to run Eklips. Here is a l
 <package folder>/game.json                         // This file stores all data, such as the main scene, scene used for loading, the project version, the Eklips version, the key events in the game.
 ```
 
+## How Eklips works
+Eklips is a Node-based game engine, where Nodes are the building blocks and Scenes are your canvas. A Scene is a hierachy of Nodes, where Nodes have parents and children. The children can have properties relative to their parents, such as position.
+Eklips also has Resource objects, a Resource may store, say, an Image, a sound effect, a Script, or a video.
+
 ## Wiki Pages
-Here are the pages for all the classes and namespaces for the Eklips language. More will be added soon.
- WIP
+Here are the pages for all the classes for the Eklips engine.
+ - [Scripting]()
+ - [Using the editor]()
+ - [Using Resources]()
+ - [Classes & Functions]()
