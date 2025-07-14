@@ -61,7 +61,7 @@ Eklips also has Resource objects, a Resource may store, say, an Image, a sound e
 
 ## Wiki Pages
 Here are the pages for all the classes for the Eklips engine.
- - [Scripting]()
- - [Using the editor]()
- - [Using Resources]()
- - [Classes & Functions]()
+ - [Scripting](https://github.com/Za9-118/Eklips/wiki/Scripting)
+ - [Using the editor](https://github.com/Za9-118/Eklips/wiki/Using-the-editor)
+ - [Using Resources](https://github.com/Za9-118/Eklips/wiki/Using-Resources)
+ - [Classes & Functions](https://github.com/Za9-118/Eklips/wiki/Classes-&-Functions)
