@@ -48,8 +48,12 @@ parameters: Any external parameters that the Resource should know about. (Dictio
 parameters["clip"]: A key in the parameters argument that is either 0, or a list with 4 entries. If 0, then nothing will happen. If a list, then the image is cropped into the dimensions of the list. (eg: [x,y,w,h])
 ```
 
+***
+
 # Media
 This Resource is the exact same as `Resource`, but used for storing pyglet Media. This has the same functions as Resource, and it does the same thing.
+
+***
 
 # img_to_sheet(img, clip)
 This function turns an Image resource into a SheetImage resource, and returns the result.
