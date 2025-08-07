@@ -109,3 +109,6 @@ Alternatively, to get a CVar value, type in the console: `sv_<name>`.
 To list all values in the console, type in the console: `sv_list`.
 
 # Section 3. Console commands
+Console commands can only be entered in the console. Every console is stored in this file, in the `/cmd` dictionary.
+
+Every entry in this dictionary's key name is the name of the command (e.g. `{"cmd": {"echo": ...}}` -> `echo arg1`), and the value is the script/pointer to run. 1 value is passed to this script, `args`, which are the arguments of the command when ran
