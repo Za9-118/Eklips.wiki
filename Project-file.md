@@ -1,6 +1,6 @@
 The project file (`game.json`) is a JSON file storing the metadata of a project, such as the main scene, scene used for loading, the project version, the Eklips version, the key entries in the game, the name of the game, the project directory, etc...
 
-It also contains things that may manipulate the behavior of Eklips, such as the console blink rate, speed, the amount of UI layers (put in a range between -x to +x), and console command code or a pointer to an Eklips script (format: `{"cmd": {"mycmd": "@pointer='res://mycmdcode.ekl', ...}}`".
+It also contains things that may manipulate the behavior of Eklips, such as the console blink rate, speed, the amount of UI layers (put in a range between -x to +x), and console command code or a pointer to an Eklips script (format: `{"cmd": {"mycmd": "@pointer=res://mycmdcode.ekl", ...}}`".
 
 # Section 1: Basic data
 
