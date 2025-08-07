@@ -2,7 +2,7 @@ Resources are quite a simple class. They have 4 functions; `__init__()`, `get()`
 
 # Resource class
 
-## Resource.__init__()
+### Resource.__init__()
 To initialize the Resource class, you can pass 4 arguments. They are all optional.
 
 ```
@@ -12,13 +12,13 @@ path: The path of the file where you got the `data` variable from. You can make 
 parameters: Any external parameters that the Resource should know about. (Dictionary)
 ```
 
-## Resource.get()
+### Resource.get()
 This function returns the data stored in the Resource.
 
-## Resource.get_path()
+### Resource.get_path()
 This function returns the file path stored in the Resource.
 
-## Resource.serialize(path)
+### Resource.serialize(path)
 ```
 path: The file path of where the data should be saved. (string)
 ```
@@ -37,7 +37,7 @@ You may get only the image by getting the `image` variable from the Resource. Ca
 # SheetImage
 A portion of a spritesheet image. Works just like a regular image resource, but saved differently.
 
-## SheetImage.__init__()
+### SheetImage.__init__()
 This is the same as all the other Resource init functions, but needs one entry in the `parameters` value.
 
 ```
