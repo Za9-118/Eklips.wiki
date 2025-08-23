@@ -51,7 +51,7 @@ Default: []
 
 Paths of scripts that will be autoloaded into the engine singleton `engine`.
 
-### directory`
+### CVar `directory`
 Type:    List
 Default: "eklips"
 
@@ -98,6 +98,12 @@ Type:    Integer
 Default: 25
 
 The layers the UI module has access to (negative and positive)
+
+### CVar `icon_file`
+Type:    String
+Default: "res://media/icon.png"
+
+The location of the image used for the project icon.
 
 ## How to use
 To get a CVar value, use the function `engine.cvars.get(cvar_name, fallback=None)`.
